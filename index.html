@@ -1,1 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Maleesha Insurance Advisor</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    color: #17243b;
+}
+
+header {
+    background: #071b3a;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #e6c36a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+.hero {
+    background: linear-gradient(120deg,#071b3a,#163e70);
+    color: white;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 28px;
+    background: #e6c36a;
+    color: #071b3a;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #071b3a;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+    border-bottom: 3px solid #d9b65c;
+}
+
+.card .icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: #09244a;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.about {
+    background: white;
+    line-height: 1.9;
+}
+
+.contact {
+    background: #071b3a;
+    color: white;
+}
+
+.contact h2 {
+    color: #e6c36a;
+}
+
+.contact p {
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+footer {
+    background: #041329;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #20c765;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    header {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    nav {
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MALEESHA INSURANCE</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#plans">Our Plans</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Protect Today.<br>Secure Tomorrow.</h1>
+
+    <p>
+        Welcome to Maleesha Insurance Advisor.
+        Discover insurance and financial protection options
+        designed to help you plan for a more secure future.
+    </p>
+
+    <a href="#plans" class="btn">Explore Our Plans</a>
+</div>
+
+<section id="plans">
+
+    <h2 class="section-title">Our Insurance Solutions</h2>
+
+    <p class="subtitle">
+        Explore protection and savings solutions for every stage of life.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">🛡️</div>
+            <h3>Life Insurance</h3>
+            <p>
+                Explore life protection options
+                to help safeguard your family's future.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌅</div>
+            <h3>Retirement Plans</h3>
+            <p>
+                Plan ahead for your retirement
+                and explore suitable retirement solutions.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Children's Education</h3>
+            <p>
+                Explore education savings plans
+                to support your children's future goals.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏥</div>
+            <h3>Health Protection</h3>
+            <p>
+                Learn about available health
+                protection and medical cover options.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💰</div>
+            <h3>Savings & Investment</h3>
+            <p>
+                Discover available savings and
+                long-term financial planning options.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+
+    <h2 class="section-title">About Us</h2>
+
+    <p>
+        Maleesha Insurance Advisor is dedicated to
+        helping individuals and families understand
+        insurance solutions and financial protection.
+
+        Our goal is to provide clear information,
+        professional guidance and customer support
+        to help you make informed decisions.
+    </p>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Let's Talk About Your Future</h2>
+
+    <p>
+        Have questions about insurance plans?
+        Contact us to learn more.
+    </p>
+
+    <a class="btn"
+       href="https://wa.me/947XXXXXXXX">
+       Contact on WhatsApp
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 Maleesha Insurance Advisor</p>
+    <p>Plan Today. Protect Tomorrow.</p>
+    <p>
+        Insurance products are subject to official
+        policy terms, conditions and eligibility.
+        This is an independent advisor information website.
+    </p>
+</footer>
+
+</body>
+</html>
